@@ -26,9 +26,21 @@ Compact music controls for Windows 11 with a blurred album background, spectrum 
 
 [![Latest release](https://img.shields.io/github/v/release/Tevas-zzz/TaskTune?label=TaskTune&color=8356c0)](https://github.com/Tevas-zzz/TaskTune/releases/latest) [![Downloads](https://img.shields.io/github/downloads/Tevas-zzz/TaskTune/total?label=Downloads&color=a44565)](https://github.com/Tevas-zzz/TaskTune/releases)
 
+## 代表作品 · GPU White Light 显卡灯控
+
+[![GPU White Light · 显卡灯控概念图](https://raw.githubusercontent.com/Tevas-zzz/GPUWhiteLight/main/banner.jpg)](https://tevas-zzz.github.io/GPUWhiteLight/)
+
+我想单独调节显卡的白光，让它和机箱里的灯光更协调。这个小工具可以调整色温、RGB 和亮度，应用后就能退出。仅适配特定硬件 ID 的技嘉 RTX 5060 雪鹰，下载前请先核对。
+
+Single-zone lighting for a specific GIGABYTE RTX 5060 variant on Windows 11. Check the hardware ID before use.
+
+**[核对型号与试色](https://tevas-zzz.github.io/GPUWhiteLight/#check)　·　[下载最新版](https://github.com/Tevas-zzz/GPUWhiteLight/releases/latest)　·　[查看项目](https://github.com/Tevas-zzz/GPUWhiteLight)**
+
+[![Latest release](https://img.shields.io/github/v/release/Tevas-zzz/GPUWhiteLight?label=GPU%20White%20Light&color=257fb0)](https://github.com/Tevas-zzz/GPUWhiteLight/releases/latest) [![Downloads](https://img.shields.io/github/downloads/Tevas-zzz/GPUWhiteLight/total?label=Downloads&color=286878)](https://github.com/Tevas-zzz/GPUWhiteLight/releases)
+
 ## 交流 · Get in touch
 
 欢迎分享使用场景、兼容性问题或新想法，中英文都可以。
 
-Questions and suggestions welcome · [LanLens Issues](https://github.com/Tevas-zzz/LanLens/issues) · [TaskTune Issues](https://github.com/Tevas-zzz/TaskTune/issues)
+Questions and suggestions welcome · [LanLens Issues](https://github.com/Tevas-zzz/LanLens/issues) · [TaskTune Issues](https://github.com/Tevas-zzz/TaskTune/issues) · [GPU White Light Issues](https://github.com/Tevas-zzz/GPUWhiteLight/issues)
 
