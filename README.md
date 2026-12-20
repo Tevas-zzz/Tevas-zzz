@@ -38,9 +38,21 @@ Single-zone lighting for a specific GIGABYTE RTX 5060 variant on Windows 11. Che
 
 [![Latest release](https://img.shields.io/github/v/release/Tevas-zzz/GPUWhiteLight?label=GPU%20White%20Light&color=257fb0)](https://github.com/Tevas-zzz/GPUWhiteLight/releases/latest) [![Downloads](https://img.shields.io/github/downloads/Tevas-zzz/GPUWhiteLight/total?label=Downloads&color=286878)](https://github.com/Tevas-zzz/GPUWhiteLight/releases)
 
+## 代表作品 · G304 Battery 鼠标电量
+
+[![G304 Battery · 任务栏电量示意](https://raw.githubusercontent.com/Tevas-zzz/G304Battery/main/banner.jpg)](https://tevas-zzz.github.io/G304Battery/)
+
+为了看一眼鼠标还有多少电，我给 Windows 任务栏做了一个小图标。绿色显示当前读数，红色提醒换电池，灰色表示读数暂时没有更新。适用于第一代 G304 / G305 的 C53F 接收器。
+
+A portable Windows tray battery indicator for the 046D:C53F receiver. Tested with a G304. No G HUB required.
+
+**[体验托盘图标](https://tevas-zzz.github.io/G304Battery/#demo)　·　[下载最新版](https://github.com/Tevas-zzz/G304Battery/releases/latest)　·　[查看项目](https://github.com/Tevas-zzz/G304Battery)**
+
+[![Latest release](https://img.shields.io/github/v/release/Tevas-zzz/G304Battery?label=G304%20Battery&color=468039)](https://github.com/Tevas-zzz/G304Battery/releases/latest) [![Downloads](https://img.shields.io/github/downloads/Tevas-zzz/G304Battery/total?label=Downloads&color=278160)](https://github.com/Tevas-zzz/G304Battery/releases)
+
 ## 交流 · Get in touch
 
 欢迎分享使用场景、兼容性问题或新想法，中英文都可以。
 
-Questions and suggestions welcome · [LanLens Issues](https://github.com/Tevas-zzz/LanLens/issues) · [TaskTune Issues](https://github.com/Tevas-zzz/TaskTune/issues) · [GPU White Light Issues](https://github.com/Tevas-zzz/GPUWhiteLight/issues)
+Questions and suggestions welcome · [LanLens Issues](https://github.com/Tevas-zzz/LanLens/issues) · [TaskTune Issues](https://github.com/Tevas-zzz/TaskTune/issues) · [GPU White Light Issues](https://github.com/Tevas-zzz/GPUWhiteLight/issues) · [G304 Battery Issues](https://github.com/Tevas-zzz/G304Battery/issues)
 
